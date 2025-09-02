@@ -1,0 +1,14 @@
+package io.github.franciscosviana.msavaliadorcredito.domain.model;
+
+import lombok.Data;
+
+import java.math.BigDecimal;
+
+@Data
+public class CartaoAprovado {
+
+    private Long id;
+    private String cartao;
+    private String bandeira;
+    private BigDecimal limiteAprovado;
+}
